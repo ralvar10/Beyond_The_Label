@@ -1,0 +1,13 @@
+*.parquet
+*.joblib
+*.pkl
+models/
+__pycache__/
+.ipynb_checkpoints/
+.conda/
+.venv/
+.env
+.env.*
+*.zip
+report_materials/
+.vscode/

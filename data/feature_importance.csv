@@ -1,0 +1,725 @@
+Feature,Importance
+numerical__retail_price,0.28858818645838175
+categorical__brand_chanel,0.06734588644994703
+binary__is_vintage,0.026789329646847212
+categorical__brand_infrequent_sklearn,0.026219931425286554
+categorical__subcategory_coats,0.022852816257383415
+categorical__subcategory_jeans,0.02023246199641996
+binary__retail_missing,0.018025184046083626
+binary__has_tags,0.01660427120163516
+categorical__brand_hermès,0.0152316440658149
+categorical__brand_diane von furstenberg,0.013184967939056168
+categorical__subcategory_pants,0.012049608258830346
+categorical__brand_christian dior,0.011187798842495949
+categorical__subcategory_jackets,0.010727818106276377
+categorical__subcategory_tops,0.010521044987724461
+categorical__subcategory_outerwear,0.008773567237798277
+categorical__brand_theory,0.008739141298422853
+categorical__department_women,0.008454685014842263
+categorical__brand_louis vuitton,0.008402727500567541
+categorical__brand_gucci,0.008024291734484433
+categorical__subcategory_skirts,0.007680024538096265
+categorical__category_clothing,0.007407476640170575
+categorical__brand_l'agence,0.007340639014896787
+categorical__category_shoes,0.006947737861064863
+categorical__brand_stuart weitzman,0.00657519956892259
+categorical__department_men,0.006538622565957034
+binary__is_leather,0.006468864180713197
+categorical__brand_vince,0.006298722456906019
+categorical__size_size: xs,0.006153893752898967
+categorical__subcategory_dresses,0.006131606603871212
+categorical__brand_the row,0.005956088660143636
+categorical__subcategory_suits-and-sets,0.005357689176398075
+binary__is_wool,0.0050518458888928405
+categorical__size_size: s,0.004768416373006467
+categorical__brand_brunello cucinelli,0.004736868088093231
+categorical__size_size: xs | us 2,0.004667226604143392
+categorical__brand_celine,0.0046513759555400856
+categorical__size_size: m,0.004557981077318619
+categorical__brand_rebecca taylor,0.004521664739706945
+binary__is_silk,0.004483315554517504
+categorical__size_size: xs | us 24,0.004119510327938136
+categorical__brand_dolce & gabbana,0.003988054268644404
+categorical__size_size: xs | us 0,0.003769372484014609
+categorical__brand_prada,0.00374249655402168
+categorical__brand_rag & bone,0.0036443766239157116
+categorical__brand_miu miu,0.0035664013216679894
+categorical__brand_valentino,0.003549472789010505
+categorical__brand_st. john,0.003400299315649888
+categorical__brand_iro,0.0033928880158642627
+categorical__subcategory_knitwear,0.003341806822926789
+categorical__size_size: l,0.0032566863022229896
+categorical__brand_chrome hearts,0.0032528899065974192
+categorical__brand_zimmermann,0.0031772209773769065
+categorical__brand_loewe,0.0031132397815560146
+categorical__brand_joie,0.0030983379887072754
+categorical__brand_loro piana,0.003082421469018191
+binary__is_suede,0.0030527620517347043
+binary__is_cashmere,0.00301070180544663
+categorical__brand_re/done,0.002994775766811278
+categorical__brand_saint laurent,0.0029759735538860237
+categorical__brand_khaite,0.0028808764822324828
+"categorical__size_size: s | us4, fr36",0.0026761104043712992
+categorical__brand_balmain,0.0025863975263264415
+categorical__brand_a.l.c.,0.002533056465723979
+"categorical__size_size: s | us4, it40",0.0024925434609062826
+categorical__brand_agolde,0.0023352119140309054
+categorical__subcategory_boots,0.0023231830697010964
+categorical__brand_alice + olivia,0.0022912381860256416
+categorical__size_size: m | us 6,0.0022540764316233666
+"categorical__size_size: xs | us2, it38",0.0022225069584614694
+categorical__brand_suno,0.0021498102256151843
+categorical__brand_oscar de la renta,0.002134845386064608
+categorical__size_infrequent_sklearn,0.0020768219562461816
+"categorical__size_size: m | us6, fr38",0.0020560430057560445
+categorical__subcategory_sneakers,0.00205529710627994
+categorical__brand_moncler,0.0020306867335557676
+categorical__size_size: s | us 4,0.0020125760930343115
+"categorical__size_size: m | us6, it42",0.001998961422560537
+categorical__brand_alexander mcqueen,0.001954751780244529
+categorical__brand_alaïa,0.0018897503064460824
+categorical__size_size: xl,0.001865420210775121
+categorical__subcategory_pumps,0.0018614742335700755
+categorical__size_size: xs | us 25,0.001753107138790955
+categorical__brand_balenciaga,0.0017511260295898113
+categorical__brand_ramy brook,0.0016733677268222986
+categorical__brand_tory burch,0.0016433053624778453
+categorical__brand_burberry,0.001639572708730904
+categorical__brand_tom ford,0.0016196632556482074
+categorical__subcategory_sandals,0.0016010638313230694
+categorical__brand_kate spade new york,0.0015677830746211097
+"categorical__size_size: m | us8, it44",0.0015604637267082916
+categorical__brand_dior men,0.0015273789536918109
+categorical__brand_mother,0.001526737121294637
+"categorical__size_size: xs | us2, fr34",0.0015097709274484146
+categorical__brand_fendi,0.001493984179399834
+categorical__brand_3.1 phillip lim,0.0014803647094675122
+categorical__brand_christian louboutin,0.0014436992738505747
+categorical__size_size: s | us 26,0.001431398858618098
+categorical__brand_veronica beard,0.0014256812938896
+categorical__size_size: petite,0.0014062596795551346
+categorical__brand_reformation,0.001405118242793356
+categorical__subcategory_flats,0.0013595440896605557
+categorical__size_size: m | us 8,0.001358140541026166
+categorical__brand_akris punto,0.001345194216828758
+categorical__brand_moussy vintage,0.0013274183081441438
+categorical__brand_nili lotan,0.0013184966730874575
+"categorical__size_size: m | us8, fr40",0.0012798702107352706
+categorical__subcategory_shorts,0.0012696548653905585
+categorical__brand_giorgio armani,0.0012687680496651862
+categorical__brand_frame,0.0012470759394384028
+categorical__brand_dries van noten,0.0012026768225943073
+binary__is_linen,0.0012000109636396339
+categorical__brand_max mara,0.0011911950409830023
+categorical__size_size: one size,0.001161609775277652
+categorical__brand_lafayette 148,0.0011571948912702489
+categorical__brand_ba&sh,0.0011556976937131583
+categorical__size_size: l | us 10,0.001061653001689212
+categorical__subcategory_dress-shirts,0.001044848025139836
+categorical__subcategory_t-shirts,0.0010288708319769137
+categorical__size_women's size: 8 | it 38,0.001008522879490667
+categorical__brand_versace,0.0009860771193096606
+categorical__brand_roberto cavalli,0.0009783907039516637
+categorical__brand_tibi,0.000953477759186167
+categorical__subcategory_jumpsuits-and-rompers,0.0009350208847634264
+"categorical__size_size: l | us10, fr42",0.0009316918521380548
+categorical__size_women's size: 7 | it 37,0.000922402960680063
+categorical__brand_aquatalia,0.0009186140786667023
+categorical__brand_nicole miller,0.0009067777815487722
+categorical__brand_salvatore ferragamo,0.000904238032432174
+categorical__brand_emilio pucci,0.0008914345328973912
+categorical__brand_sandro,0.0008846209332809769
+categorical__brand_rick owens,0.0008831569156878703
+categorical__brand_bottega veneta,0.0008811337187381649
+categorical__size_women's size: 9 | it 39,0.000877789249505948
+categorical__brand_helmut lang,0.0008740082750048281
+categorical__brand_michael kors,0.0008733485494454858
+categorical__brand_milly,0.0008713464734600055
+categorical__size_size: xxs,0.0008611964405266032
+categorical__size_size: xxl,0.0008560178533364978
+categorical__brand_akris,0.0008548813136543737
+categorical__brand_st. john collection,0.0008506460888788761
+categorical__brand_ugg,0.0008461152739723458
+categorical__brand_carmen marc valvo,0.0008444643578983761
+categorical__brand_allsaints,0.000842605844669538
+categorical__brand_derek lam 10 crosby,0.0008407044007525516
+categorical__subcategory_suiting,0.0008304426185308334
+categorical__brand_maison margiela,0.0008150324324748881
+categorical__subcategory_casual-shirts,0.0008091569617388516
+categorical__size_women's size: 10 | it 40,0.0008021348959110171
+categorical__brand_lanvin,0.0007819672773079207
+categorical__size_women's size: 8.5 | it 38.5,0.0007720714910872374
+categorical__brand_portia & scarlett,0.0007521693205541919
+categorical__brand_canada goose,0.0007487720279232707
+categorical__brand_stella mccartney,0.00074344133213689
+categorical__size_women's size: 6 | it 36,0.0007419069349869278
+categorical__brand_toteme,0.0007285062702053828
+categorical__size_size: xl | us 12,0.0007195313420738048
+categorical__brand_donna karan,0.0007152506595006797
+binary__is_nylon,0.0007151614970665048
+categorical__brand_polo ralph lauren,0.0007120503750141302
+"categorical__size_size: xs | us0, it36",0.0007091910372147708
+categorical__brand_misa los angeles,0.0007062830738991863
+categorical__brand_chloé,0.0007043822698059323
+categorical__brand_gianni versace,0.0007029299315893299
+categorical__brand_r13,0.000699332322604676
+categorical__brand_escada,0.0006989338385155281
+"categorical__size_size: l | us10, it46",0.0006728223535197439
+categorical__brand_cynthia rowley,0.000666839136188883
+categorical__brand_armani collezioni,0.0006662824763953836
+categorical__brand_carolina herrera,0.0006629213305402026
+categorical__brand_ulla johnson,0.0006533598351486926
+categorical__brand_maje,0.0006513852358168343
+categorical__brand_derek lam,0.0006324609252593694
+binary__is_denim,0.0006309429746508605
+categorical__size_size: s | us 27,0.0006308757773845388
+categorical__brand_fur,0.0006152628211405293
+categorical__brand_thom browne,0.0006104308886674216
+categorical__brand_bob mackie,0.0006102250134327159
+categorical__brand_james perse,0.0006089423466499481
+categorical__brand_closed,0.0005808711961268674
+categorical__size_women's size: 7.5 | it 37.5,0.0005700026138624449
+categorical__brand_givenchy,0.0005379970877969535
+categorical__size_women's size: 8,0.0005279155278430016
+categorical__subcategory_sweatshirts-and-hoodies,0.0005217143615344153
+categorical__brand_etcetera,0.000519450933969321
+categorical__brand_l.k. bennett,0.0005193258964619563
+categorical__brand_gabriela hearst,0.0005183186429980859
+categorical__subcategory_sweaters,0.0005169654610900284
+"categorical__size_size: m | us38, it48",0.0005108487031666978
+categorical__brand_emporio armani,0.0005080684595925665
+categorical__size_women's size: 7 | us 7,0.0005035165702846827
+categorical__brand_etro,0.000495778501893867
+categorical__brand_vivienne westwood,0.0004900425190336503
+categorical__brand_manolo blahnik,0.00048641798417482145
+categorical__size_women's size: 9.5 | it 39.5,0.0004832500747615216
+categorical__brand_jimmy choo,0.00047906973890361027
+categorical__size_women's size: 6,0.00047781980023404313
+categorical__brand_missoni,0.00047561262910523583
+categorical__brand_marcell von berlin,0.00046805691389808097
+categorical__brand_ted baker,0.0004655416608488285
+categorical__brand_joseph,0.00046529098910876455
+categorical__brand_étoile isabel marant,0.0004629099977694841
+categorical__brand_ralph lauren purple label,0.0004555042710720241
+categorical__brand_bruno magli,0.0004547578045982093
+categorical__size_women's size: 11 | it 41,0.00044225975107616786
+categorical__size_women's size: 6.5 | us 6.5,0.00044151793110561936
+categorical__size_women's size: 8.5 | us 8.5,0.0004390524831471844
+categorical__brand_farm rio,0.0004290474859626512
+categorical__subcategory_loungewear,0.00042589048706674756
+categorical__brand_sonia rykiel,0.0004215652511317786
+categorical__size_women's size: 6.5 | it 36.5,0.0004210219149243252
+categorical__brand_dôen,0.0004178752526277927
+categorical__brand_pleats please issey miyake,0.00041518910794364073
+categorical__size_women's size: 6 | us 6,0.0004102738264167065
+categorical__brand_paul stuart,0.0004090129159265988
+"categorical__size_size: s | us4, uk8",0.0004066053549965429
+categorical__brand_ganni,0.00040569626760135686
+categorical__brand_lela rose,0.0004036291902583211
+categorical__brand_mugler,0.000397707166262574
+categorical__brand_schutz,0.0003893489568361744
+categorical__brand_raquel allegra,0.0003886134792687999
+categorical__brand_opening ceremony,0.00038833462717943696
+categorical__brand_moussy,0.00038632185040168165
+categorical__brand_zadig & voltaire,0.00038616130856450716
+"categorical__size_size: l | us40, it50",0.0003819545462560341
+categorical__brand_halston,0.00037921178545649386
+categorical__brand_bally,0.00037741257996563805
+categorical__size_women's size: 7,0.0003758642380426449
+categorical__brand_barney's new york,0.0003641507348280946
+categorical__brand_t by alexander wang,0.0003603101782001539
+categorical__brand_burberry london,0.0003601589633188439
+categorical__brand_sea new york,0.0003595077704884417
+categorical__brand_the elder statesman,0.00035299753482051575
+categorical__brand_thierry mugler,0.00035173259615641145
+categorical__brand_staud,0.0003506105498068478
+categorical__brand_xirena,0.0003390610029171806
+categorical__brand_roland mouret,0.0003383233990698756
+categorical__brand_isabel marant,0.000337181952028488
+categorical__brand_issey miyake,0.00033599122175094877
+categorical__size_women's size: 7.5,0.00033301961524286327
+categorical__size_women's size: 8 | us 8,0.00031680478150127576
+categorical__size_women's size: 9,0.00031665732500208875
+categorical__brand_white + warren,0.000311804664109514
+categorical__brand_sacai,0.00031039945791219535
+categorical__brand_marni,0.0003083514414490408
+categorical__brand_ralph lauren collection,0.0003078539335458458
+categorical__brand_bode,0.0003066248728787536
+categorical__brand_gianvito rossi,0.0003046355819502569
+categorical__brand_nike,0.00029705940114922995
+categorical__brand_calvin klein collection,0.0002967934331051146
+categorical__brand_golden goose,0.0002965033065245679
+categorical__subcategory_loafers,0.00029296355573062984
+categorical__brand_slvrlake,0.00029244504568351275
+categorical__brand_sézane,0.0002923425439740046
+categorical__brand_comme des garçons,0.00029092116734296764
+"categorical__size_size: xl | us12, fr44",0.00029022166207712464
+categorical__brand_tod's,0.00028507729724755606
+categorical__size_women's size: 6.5,0.00028415016549447353
+categorical__brand_frye,0.00027933810376699284
+categorical__brand_prada sport,0.0002791979810486309
+categorical__size_men's size: 9,0.00027066425984890156
+categorical__brand_3x1,0.0002679968379351982
+categorical__brand_vintage - unbranded,0.0002668492248416271
+"categorical__size_size: m | us6, uk10",0.00026417707683019096
+categorical__brand_alexandre birman,0.0002617941246791031
+categorical__brand_alémais,0.00026145190630487306
+categorical__brand_jil sander,0.00026005397749044747
+categorical__brand_pedro garcia,0.0002598410885890198
+categorical__brand_rebecca minkoff,0.000256935766059636
+categorical__brand_piazza sempione,0.0002562842854225127
+categorical__brand_yves saint laurent rive gauche,0.00025514653634838724
+categorical__size_size: xl | us 14,0.0002527730204547537
+categorical__brand_acne studios,0.000252610721851143
+"categorical__size_size: xs | us2, uk6",0.000252330390657064
+"categorical__size_size: xs | us0, uk4",0.0002516605733050795
+categorical__brand_jenni kayne,0.00025092783420422557
+categorical__brand_yigal azrouël,0.00024926982706602004
+categorical__brand_louis feraud,0.000248055324936025
+categorical__size_women's size: 5 | it 35,0.0002432640222795656
+categorical__brand_proenza schouler,0.00024316199837499903
+categorical__brand_neiman marcus,0.0002423379266721057
+categorical__brand_la doublej,0.0002379179225861767
+categorical__size_size: xs | us 23,0.00023626182516606014
+categorical__size_size: xxl | us 16,0.00023255615919815027
+categorical__brand_badgley mischka,0.00022746527363018087
+categorical__brand_alex perry,0.0002240764642351144
+categorical__brand_marc by marc jacobs,0.000223907079586399
+categorical__brand_john varvatos,0.00022297747949102129
+categorical__size_size: 3xl,0.0002196388154615988
+categorical__brand_alexandre vauthier,0.00021925774550107718
+categorical__brand_by malene birger,0.0002183936428876136
+categorical__brand_jean paul gaultier,0.00021549298410796422
+categorical__brand_moschino,0.00021489667686530635
+categorical__brand_saks fifth avenue,0.0002143718746500486
+categorical__subcategory_polos,0.00021363082854489407
+categorical__size_size: m | us 28,0.00021179600178304172
+categorical__brand_reiss,0.00021071962041188986
+categorical__brand_alexander wang,0.00021034850057341671
+categorical__brand_grlfrnd,0.00020658905904115112
+categorical__brand_jonathan simkhai,0.00020438909582605098
+categorical__brand_altuzarra,0.00020329161583007273
+categorical__brand_giuseppe zanotti,0.00020209682626880194
+categorical__brand_donald pliner,0.00019732144707465126
+categorical__brand_gallery dept.,0.0001964305895919568
+categorical__brand_jason wu,0.0001909472102943533
+categorical__brand_cinq à sept,0.00018964027537953385
+categorical__brand_kenzo,0.0001893233323186583
+categorical__brand_aquazzura,0.00018916245363788788
+categorical__brand_weekend max mara,0.0001890895151190079
+categorical__size_women's size: 10,0.00018666799910940077
+categorical__brand_the great,0.00018353610855755483
+"categorical__size_size: xl | us42, it52",0.00018201086409328746
+categorical__subcategory_oxfords,0.00017980358396476858
+binary__is_velvet,0.00017828016545777268
+categorical__brand_elie saab,0.00017078151781695701
+categorical__brand_herno,0.00017022712981900695
+categorical__brand_safiyaa,0.00016974680715048683
+categorical__brand_simone rocha,0.00016865537699977643
+categorical__size_women's size: 9 | us 9,0.00016743124160950736
+categorical__size_men's size: 9.5,0.000166456617455432
+categorical__brand_moncler grenoble,0.00016636723113456779
+categorical__brand_mackage,0.0001660836404620597
+categorical__brand_johanna ortiz,0.0001657755188272588
+categorical__brand_norma kamali,0.00016535638675014243
+categorical__brand_amina muaddi,0.00016467661375443404
+categorical__brand_jamie haller,0.00016353231476411804
+categorical__size_women's size: 8.5,0.00016305943406853102
+categorical__brand_ann demeulemeester,0.0001628906397782021
+categorical__size_women's size: 9.5,0.00016222793556965677
+categorical__size_women's size: 9.5 | us 9.5,0.00016075154826214084
+categorical__size_women's size: 5.5 | us 5.5,0.00015937342354959224
+categorical__brand_nour hammour,0.00015841376264809584
+categorical__subcategory_lounge-and-sleepwear,0.00015741022477357188
+"categorical__size_size: xxl | us44, it54",0.00015649364718324139
+categorical__brand_hill house home,0.0001520945704608201
+categorical__subcategory_swimwear,0.00015162150826345997
+categorical__brand_loveshackfancy,0.000151297967276959
+categorical__brand_a.p.c.,0.00015102540420589466
+categorical__size_women's size: 10.5 | it 40.5,0.00015095924874342485
+"categorical__size_size: xl | us14, fr46",0.00015080819236534056
+categorical__brand_see by chloé,0.00015079916356424943
+categorical__brand_rachel gilbert,0.0001506145741062302
+categorical__brand_paco rabanne,0.00015053110686125829
+categorical__brand_herve leger,0.00015006371650384115
+categorical__brand_'s max mara,0.00014980386724932937
+categorical__brand_mac duggal,0.0001487406743122363
+categorical__brand_jacquemus,0.00014586855794623978
+categorical__brand_halston heritage,0.00014516900026311188
+categorical__brand_nicholas,0.0001449916979362993
+categorical__brand_lemaire,0.0001439383774563548
+categorical__brand_burberry's,0.0001419769179864307
+categorical__brand_lauren manoogian,0.00014173118549054873
+categorical__brand_alexis,0.00014048345731728685
+categorical__brand_kiton,0.00014036596181620593
+categorical__brand_moschino cheap and chic,0.00014017667909167774
+categorical__brand_teri jon by rickie freeman,0.00013887342861464627
+categorical__brand_chado by ralph rucci,0.00013872369636550085
+categorical__brand_blumarine,0.00013609378295505813
+categorical__brand_amiri,0.0001355361724898617
+categorical__brand_twp,0.00013541535171089712
+categorical__brand_saloni,0.00013419653954033022
+categorical__brand_marc jacobs,0.00013412692247717346
+categorical__brand_marchesa notte,0.0001311874438779818
+"categorical__size_size: s | us36, it46",0.00013072212772929592
+categorical__brand_high sport,0.00012851873096898295
+categorical__brand_sachin + babi,0.0001283664547923622
+categorical__brand_favorite daughter,0.00012830579844005807
+categorical__brand_camilla,0.00012751083312201225
+categorical__brand_faithfull the brand,0.00012745611923828013
+categorical__brand_j. mendel,0.00012745329621907867
+categorical__size_men's size: 10,0.00012699524001710252
+categorical__brand_m missoni,0.00012682815374414586
+categorical__brand_cult gaia,0.00012669254665507011
+categorical__size_size: m | us 30,0.00012494027247710753
+categorical__brand_burberry brit,0.00012350483764901984
+categorical__brand_self-portrait,0.00012336607598383532
+categorical__brand_magda butrym,0.00012235110188642246
+categorical__size_women's size: 12 | it 42,0.000122339357264379
+categorical__brand_sportmax,0.00012165771524254736
+categorical__brand_lisa yang,0.00012157323044557265
+categorical__brand_michael michael kors,0.00011839685839909444
+categorical__brand_ermenegildo zegna,0.00011825411820393415
+categorical__brand_michael kors collection,0.00011818560257100731
+categorical__size_women's size: 7.5 | us 7.5,0.00011733760396103095
+categorical__brand_erdem,0.00011488921499940686
+categorical__brand_ferragamo,0.00011477237010340031
+categorical__brand_gucci x adidas,0.00011463994617041467
+categorical__brand_burberry prorsum,0.0001143262646515817
+categorical__brand_essentials - fear of god,0.00011373631357571959
+categorical__brand_giambattista valli,0.00011338572637834492
+categorical__brand_the kooples,0.00011199883580510528
+"categorical__size_size: xl | us12, it48",0.00011175381392713478
+categorical__brand_red valentino,0.00011118950295017437
+categorical__brand_emilia wickstead,0.00011103653975120728
+categorical__size_women's size: 11,0.00011096312936322933
+categorical__brand_yves saint laurent,0.0001104274812335442
+categorical__brand_markarian,0.00010903369976883516
+categorical__size_women's size: 5.5 | it 35.5,0.00010889311705982681
+categorical__size_men's size: 12,0.00010860790620869946
+categorical__brand_barbour,0.00010820386817960044
+categorical__brand_retrofête,0.00010609162887517178
+"categorical__size_size: l | us10, de40",0.0001041757625040241
+categorical__brand_vita kin,0.00010363116304885851
+categorical__brand_just cavalli,0.00010303152312107786
+categorical__size_size: m | us 29,0.00010236045730517686
+categorical__size_men's size: 11,0.00010038246305975364
+categorical__brand_loeffler randall,9.966557918139824e-05
+"categorical__size_size: m | us8, uk12",9.949118232777929e-05
+categorical__brand_jonathan cohen,9.832603883130717e-05
+categorical__brand_courrèges,9.802484698351456e-05
+categorical__brand_blazé milano,9.715564366762387e-05
+categorical__brand_equipment,9.45352109985097e-05
+categorical__brand_off-white,9.451671320550617e-05
+categorical__size_men's size: 11 | eu 44,9.393001642764239e-05
+categorical__brand_mara hoffman,9.178929201797401e-05
+categorical__brand_rosetta getty,9.085940935090473e-05
+categorical__brand_rick owens drkshdw,8.971189783399187e-05
+categorical__brand_yves salomon,8.864554844462773e-05
+categorical__brand_d&g,8.823749919823917e-05
+categorical__brand_monique lhuillier,8.80908185455097e-05
+categorical__size_men's size: 8,8.771031739221608e-05
+categorical__brand_larroude,8.421420539858852e-05
+categorical__brand_victoria beckham,8.380637584077768e-05
+categorical__brand_junya watanabe comme des garçons,8.379787353188124e-05
+categorical__brand_roger vivier,8.295070748062875e-05
+categorical__brand_freda salvador,8.238238173967095e-05
+categorical__brand_anine bing,8.183436628035445e-05
+categorical__brand_lucchese,7.762340082114626e-05
+categorical__brand_officine generale,7.719155612878705e-05
+categorical__brand_samantha sung,7.685619987972182e-05
+categorical__brand_rené caovilla,7.467513103675591e-05
+categorical__brand_adam lippes,7.405785414548741e-05
+"categorical__size_women's size: 8 | us8, it38",7.363022154880805e-05
+"categorical__size_size: xxl | us46, it56",7.337368195570438e-05
+categorical__brand_cotton citizen,7.2765964156378e-05
+categorical__size_women's size: 5,7.241493167724133e-05
+"categorical__size_size: xxl | us38, it54",7.187215024004476e-05
+categorical__size_men's size: 8.5,7.112324461695456e-05
+categorical__brand_la perla,7.073220016255802e-05
+categorical__brand_st. john evening,6.96912304034077e-05
+categorical__brand_jordan,6.853739472165892e-05
+categorical__brand_apiece apart,6.792586502347716e-05
+categorical__brand_loewe paula's ibiza,6.787526116110142e-05
+categorical__brand_mm6 maison margiela,6.578423072813421e-05
+categorical__brand_hatch,6.515161634559327e-05
+categorical__brand_rta,6.490990270158854e-05
+categorical__brand_rosie assoulin,6.451091442392199e-05
+categorical__brand_john elliott,6.323126443756679e-05
+categorical__brand_a.w.a.k.e. mode,6.163860378251085e-05
+categorical__brand_philosophy di lorenzo serafini,6.141239492765629e-05
+categorical__brand_guidi,6.129360461536632e-05
+categorical__brand_ralph lauren black label,6.109793231364526e-05
+categorical__brand_generation love,6.0702714022744226e-05
+categorical__brand_rachel comey,5.912229013948409e-05
+categorical__size_men's size: 10 | us 10,5.834778871752769e-05
+categorical__brand_homme plissé issey miyake,5.81672530530735e-05
+categorical__brand_john galliano,5.768013144294882e-05
+categorical__brand_suitsupply,5.7253756168173916e-05
+categorical__size_men's size: 12 | uk 11,5.6696266113907725e-05
+categorical__brand_brochu walker,5.4162445208843845e-05
+categorical__brand_lauren ralph lauren,5.306954218188401e-05
+categorical__brand_coach,5.238153565480981e-05
+categorical__brand_brioni,5.177189328622044e-05
+categorical__size_men's size: 10 | eu 43,5.111466346011477e-05
+categorical__brand_zac posen,5.0951807673848294e-05
+categorical__brand_nanushka,5.0454528740733124e-05
+categorical__brand_dior homme,5.0258073015249146e-05
+categorical__brand_aviator nation,5.0241869391278094e-05
+categorical__brand_dissh,5.02114871663713e-05
+categorical__brand_supreme,5.013826950203487e-05
+categorical__size_men's size: 12 | eu 45,5.0085281111627254e-05
+categorical__brand_me+em,4.981086246540598e-05
+categorical__brand_ronny kobo,4.880798210156497e-05
+"categorical__size_size: m | us6, dk36",4.860132791850821e-05
+"categorical__size_women's size: 7 | us7, it37",4.84100198346549e-05
+"categorical__size_women's size: 10 | us10, it40",4.7052162718298236e-05
+categorical__brand_naked cashmere,4.695371249530392e-05
+categorical__size_men's size: 13,4.68822782043274e-05
+categorical__brand_philipp plein,4.655115258219179e-05
+categorical__brand_bogner,4.652470336643858e-05
+categorical__size_men's size: 9 | eu 42,4.6422395285703675e-05
+categorical__brand_wardrobe.nyc,4.6418258762576824e-05
+"categorical__size_size: xxl | us16, fr48",4.623314763045099e-05
+categorical__size_men's size: 10.5,4.5947103190678535e-05
+"categorical__size_size: xxl | us48, it58",4.571625795012754e-05
+categorical__brand_naadam,4.521119033586262e-05
+"categorical__size_size: xs | us0, fr32",4.516742077701083e-05
+categorical__brand_leset,4.5072388068244475e-05
+categorical__brand_marina rinaldi,4.414561578796842e-05
+categorical__brand_sleeper,4.4039988433375624e-05
+categorical__brand_chiara boni,4.3618820556728035e-05
+"categorical__size_size: xs | us34, it44",4.3491174623194086e-05
+categorical__brand_astr,4.323628423326308e-05
+categorical__brand_yohji yamamoto,4.291860239103371e-05
+categorical__brand_zegna,4.2552290015828886e-05
+categorical__brand_patbo,4.234617972127869e-05
+categorical__brand_david koma,4.171198702173428e-05
+"categorical__size_women's size: 6 | us6, it36",4.12274964973689e-05
+categorical__brand_versace collection,4.0581269043293906e-05
+categorical__brand_ralph lauren,4.056089139822183e-05
+categorical__size_men's size: 11 | uk 10,4.030122425965201e-05
+"categorical__size_women's size: 9 | us9, it39",3.9949733204172527e-05
+categorical__brand_christian lacroix,3.9860635693828273e-05
+categorical__brand_yohji yamamoto pour homme,3.985485474783935e-05
+categorical__brand_libertine,3.9377854543471066e-05
+categorical__brand_eskandar,3.910470660425965e-05
+categorical__brand_gianfranco ferre,3.8377791139973346e-05
+categorical__brand_bernadette,3.7969223292653365e-05
+categorical__brand_christian louboutin x marvel,3.795386250524026e-05
+categorical__brand_co.,3.768671336539691e-05
+categorical__brand_tadashi shoji,3.765882185781995e-05
+categorical__brand_arc'teryx,3.739297433166431e-05
+categorical__brand_christopher esber,3.695632979711644e-05
+categorical__brand_la vie style house,3.695268612787604e-05
+categorical__brand_st. john couture,3.644292963974531e-05
+categorical__size_men's size: 10 | uk 9,3.6397859061959126e-05
+categorical__brand_y's by yohji yamamoto,3.634140422335267e-05
+categorical__brand_scanlan theodore,3.608447530618023e-05
+categorical__size_women's size: 10.5,3.580009639772146e-05
+categorical__brand_the vampire's wife,3.554919854857199e-05
+categorical__size_men's size: 9 | uk 8,3.5503254170082044e-05
+categorical__size_size: m | us 32,3.490898019429447e-05
+categorical__brand_elliatt,3.486942341751458e-05
+categorical__brand_jenny packham,3.41748768230174e-05
+categorical__brand_the frankie shop,3.3643855610713786e-05
+categorical__size_women's size: 5 | us 5,3.3222402036730155e-05
+categorical__brand_guest in residence,3.3084100677500384e-05
+categorical__brand_cara cara,3.296329327995528e-05
+categorical__brand_brandon maxwell,3.25990465737873e-05
+categorical__brand_for love & lemons,3.236419203229072e-05
+categorical__brand_alex mill,3.2311670997883514e-05
+categorical__brand_maison martin margiela,3.22963990582237e-05
+categorical__brand_sprwmn,3.225052899564731e-05
+categorical__brand_ch carolina herrera,3.2230443290906927e-05
+categorical__brand_citizens of humanity,3.1476423455622836e-05
+categorical__size_men's size: 8 | eu 41,3.146259059318625e-05
+categorical__brand_isaia,3.1289292182655286e-05
+categorical__brand_off-white x nike,3.082402833942735e-05
+categorical__brand_moschino couture,3.0609917844674265e-05
+categorical__brand_natalie martin,3.033564895986896e-05
+categorical__brand_goop g. label,2.9939828746778935e-05
+categorical__brand_raf simons,2.992110977896741e-05
+"categorical__size_women's size: 7.5 | us7.5, it37.5",2.9879375161470997e-05
+categorical__brand_réalisation par,2.9832895698657583e-05
+categorical__size_women's size: 11.5 | it 41.5,2.976620910755978e-05
+categorical__brand_sue wong,2.9756434701094268e-05
+categorical__brand_max mara studio,2.951293072928502e-05
+"categorical__size_size: xl | us14, it50",2.9416920595452162e-05
+categorical__brand_rodarte,2.9313183688784854e-05
+categorical__brand_simkhai,2.924472371876508e-05
+categorical__brand_apparis,2.918020657495696e-05
+categorical__size_size: xl | us 36,2.9161380370598887e-05
+categorical__brand_bronx & banco,2.9100378215973266e-05
+categorical__brand_rrl & co.,2.8958097242980483e-05
+"categorical__size_women's size: 8.5 | us8.5, it38.5",2.8955007727737544e-05
+categorical__brand_solace london,2.867583635381872e-05
+categorical__brand_christopher john rogers,2.7929156084694323e-05
+categorical__brand_smythe,2.784715771699677e-05
+categorical__brand_goldbergh,2.7371558698927006e-05
+categorical__brand_dennis basso,2.719491525611573e-05
+categorical__brand_visvim,2.7048302877475415e-05
+"categorical__size_size: m | us32, it48",2.619078953319772e-05
+categorical__brand_paris texas,2.603111392607662e-05
+categorical__size_size: s | us 30,2.5793347129232214e-05
+categorical__brand_sandy liang,2.5148338242100365e-05
+categorical__brand_perfect moment,2.4841237087489836e-05
+categorical__size_women's size: 10 | us 10,2.457140151598072e-05
+categorical__size_men's size: 11.5,2.402972502607445e-05
+categorical__brand_poupette st barth,2.4019869420457105e-05
+categorical__brand_hunter bell,2.3679490325380356e-05
+categorical__brand_dsquared²,2.334233289127424e-05
+categorical__brand_st. agni,2.3322318951404077e-05
+categorical__size_men's size: 7 | eu 40,2.3196147822312225e-05
+categorical__size_men's size: 8 | uk 7,2.3081448646452757e-05
+"categorical__size_size: xl | us36, it52",2.2918659548015605e-05
+categorical__brand_ser.o.ya,2.290105204102609e-05
+categorical__brand_la petite robe di chiara boni,2.2847095116134966e-05
+categorical__brand_paloma wool,2.2842600166187157e-05
+categorical__brand_éterne,2.2452068724931254e-05
+"categorical__size_size: m | us38, fr48",2.2298693415570567e-05
+categorical__size_size: l | us 34,2.2151760188887752e-05
+"categorical__size_women's size: 11 | us11, it41",2.2007779724042715e-05
+categorical__brand_jean paul gaultier soleil,2.182168939648893e-05
+categorical__brand_16arlington,2.1796491521592598e-05
+categorical__brand_charo ruiz,2.1775328216045946e-05
+categorical__brand_vera wang,2.1650908537942603e-05
+categorical__size_women's size: 5.5,2.1540668637395895e-05
+categorical__brand_rhode,2.140452365254583e-05
+categorical__brand_kapital,2.111553916476138e-05
+"categorical__size_size: l | us34, it50",2.1113034813328956e-05
+categorical__brand_alix of bohemia,2.0598900619125797e-05
+categorical__brand_rebecca vallance,2.051952508284546e-05
+categorical__brand_posse,2.039511373854148e-05
+"categorical__size_women's size: 9.5 | us9.5, it39.5",2.0314181696157054e-05
+categorical__brand_caroline constas,2.0264897723538544e-05
+categorical__size_size: 3xl | us 18,2.0237676275674258e-05
+categorical__brand_stand studio,2.0141798178281938e-05
+categorical__size_men's size: 9.5 | uk 8.5,2.000571496261445e-05
+"categorical__size_size: m | us6, de36",1.97744888545548e-05
+categorical__brand_la ligne,1.9744359362285192e-05
+"categorical__size_size: l | us10, uk14",1.971929026841867e-05
+categorical__size_men's size: 9 | us 9,1.9431618671384885e-05
+categorical__brand_attico,1.9244023929853966e-05
+categorical__brand_alessandra rich,1.879483888104552e-05
+categorical__brand_cecilie bahnsen,1.8552848642115654e-05
+categorical__brand_zhivago,1.8409148790138128e-05
+categorical__brand_temperley london,1.820743747064231e-05
+categorical__size_men's size: 13 | eu 46,1.7032172831761627e-05
+categorical__size_men's size: 12 | us 12,1.668018810268363e-05
+categorical__brand_silvia tcherassi,1.6528502228545855e-05
+categorical__brand_berluti,1.6190020593402843e-05
+categorical__size_men's size: 11.5 | uk 10.5,1.6003915552664477e-05
+categorical__brand_birkenstock,1.590353972669072e-05
+categorical__brand_palm angels,1.5571550015652615e-05
+categorical__brand_alberta ferretti,1.5340830204330723e-05
+categorical__brand_aimé leon dore,1.5179397178588768e-05
+categorical__size_men's size: 7.5 | eu 40.5,1.5082710991973574e-05
+categorical__brand_sam.,1.4812916566785226e-05
+"categorical__size_size: xxl | us18, fr50",1.4744508200673492e-05
+categorical__brand_loulou studio,1.458761733581123e-05
+categorical__brand_new arrivals,1.4406373873383457e-05
+categorical__size_men's size: 9.5 | us 9.5,1.4379308227682417e-05
+"categorical__size_size: l | us16, it41",1.3897331697971853e-05
+categorical__brand_aje,1.3801473378369293e-05
+categorical__brand_andrew gn,1.3580188365991178e-05
+categorical__size_size: m | us 38,1.340300570172807e-05
+categorical__brand_by far,1.3233428289946806e-05
+categorical__brand_suzie kondi,1.2954080195208469e-05
+categorical__size_men's size: 7,1.2837414259285738e-05
+categorical__brand_patagonia,1.2637136982177127e-05
+categorical__brand_coperni,1.2247866826287627e-05
+categorical__size_size: l | us 31,1.2230167741312348e-05
+categorical__size_men's size: 13 | uk 12,1.2179939217123784e-05
+categorical__brand_the office of angela scott,1.2025933859480125e-05
+categorical__brand_casablanca,1.180599618740182e-05
+categorical__brand_ciao lucia,1.1610506090912365e-05
+categorical__brand_j.w. anderson,1.1518337431910644e-05
+"categorical__size_size: xxl | us16, it52",1.1268505052599543e-05
+categorical__brand_fear of god,1.1180893833741209e-05
+categorical__brand_moose knuckles,1.0934541409383868e-05
+categorical__brand_helsa,1.0897856265406933e-05
+categorical__brand_sir.,1.0780522861722114e-05
+"categorical__size_size: m | us8, dk38",1.0564361057749771e-05
+categorical__brand_dr. martens,1.026586615248237e-05
+categorical__brand_anne fontaine,1.0245802561721222e-05
+categorical__size_men's size: 9.5 | eu 42.5,1.0207983232798823e-05
+categorical__brand_miaou,1.0174134005098404e-05
+categorical__size_men's size: 9.5 | uk 9,9.739994061819162e-06
+categorical__size_men's size: 8.5 | uk 7.5,9.710595912007773e-06
+categorical__brand_area,9.583845810681962e-06
+categorical__brand_varley,9.57455230038349e-06
+categorical__size_men's size: 10.5 | uk 9.5,9.563865712316446e-06
+categorical__brand_matteau,9.522168812501234e-06
+categorical__size_men's size: 10.5 | eu 43.5,9.138955190759611e-06
+categorical__size_women's size: 10 | fr 41,8.312538544431282e-06
+categorical__size_men's size: 8 | us 8,8.167050555066686e-06
+categorical__size_men's size: 10.5 | us 10.5,8.133383634006791e-06
+categorical__brand_eleventy,8.119964367821638e-06
+categorical__brand_forte_forte,7.993602432299842e-06
+categorical__brand_terani couture,7.87163852035334e-06
+categorical__brand_proenza schouler white label,7.4260132589382814e-06
+categorical__size_men's size: 6 | eu 39,7.4172911200367605e-06
+categorical__brand_fabiana filippi,7.224530199130718e-06
+categorical__brand_selkie,7.116480709266245e-06
+categorical__subcategory_espadrilles,6.879979017634093e-06
+categorical__brand_la maille sezane,6.537578472541017e-06
+categorical__brand_auralee,6.429895387808162e-06
+categorical__size_men's size: 8.5 | eu 41.5,6.279681015205751e-06
+categorical__size_size: 4xl,6.1338489813633485e-06
+categorical__brand_ami,6.099397054780869e-06
+categorical__brand_alanui,5.840927842824378e-06
+categorical__brand_jovani,5.5684586291307945e-06
+categorical__brand_rhude,5.457566538386309e-06
+categorical__brand_rick owens lilies,5.35134365367927e-06
+categorical__size_women's size: 12,5.323295110930506e-06
+categorical__size_women's size: 7 | fr 38,4.919653762044435e-06
+categorical__brand_vivienne westwood anglomania,4.816840091357072e-06
+"categorical__size_size: s | us4, dk34",4.779803134584489e-06
+categorical__brand_tove,4.751619922820299e-06
+categorical__brand_victoria victoria beckham,4.588304975479886e-06
+categorical__brand_p. johnson,4.545718098877903e-06
+categorical__size_women's size: 4 | it 34,4.46309627321029e-06
+categorical__brand_simon miller,4.460846182300295e-06
+categorical__size_women's size: 9 | fr 40,4.413069364211894e-06
+categorical__brand_greg lauren,4.387270487543551e-06
+categorical__size_women's size: 8 | fr 39,4.274799675155819e-06
+categorical__brand_monse,4.118890315665784e-06
+categorical__brand_who decides war,4.0854820723004225e-06
+categorical__size_women's size: 4.5 | it 34.5,4.060194557502661e-06
+categorical__size_men's size: 11.5 | eu 44.5,4.014843660578288e-06
+categorical__brand_y-3,3.7118711839993555e-06
+categorical__brand_lisa marie fernandez,3.6452954083745918e-06
+categorical__brand_mach & mach,3.626117782446302e-06
+categorical__brand_vetements,3.566282689894881e-06
+"categorical__size_women's size: 6.5 | us6.5, it36.5",3.3243454391297738e-06
+categorical__size_women's size: 13 | it 43,3.300669297676085e-06
+"categorical__size_size: s | us30, it46",3.300566155458371e-06
+categorical__brand_caron callahan,3.1957978947264516e-06
+categorical__brand_attersee,2.924826666888516e-06
+categorical__brand_dion lee,2.8101936844357076e-06
+categorical__brand_comme des garçons comme des garçons,2.682620777703753e-06
+categorical__brand_sablyn,2.6175569895313085e-06
+categorical__brand_stone island,2.602299423179189e-06
+categorical__brand_kith,2.3980687539490983e-06
+categorical__size_size: xxs | us 00,2.3943293666034793e-06
+categorical__size_size: xs | it38,2.1761858830757486e-06
+categorical__brand_fleur du mal,1.971812644525084e-06
+categorical__size_women's size: 6 | fr 37,1.9459962303377554e-06
+categorical__brand_agua bendita,1.8576213223985445e-06
+categorical__brand_wales bonner,1.7741700042772287e-06
+categorical__brand_aya muse,1.7157363663072501e-06
+categorical__brand_lapointe,1.6572439619049534e-06
+categorical__brand_frances valentine,1.1565178394121384e-06
+categorical__brand_sofie d'hoore,1.1021162589257328e-06
+categorical__size_women's size: 11.5,1.1015025174045257e-06
+categorical__brand_rotate birger christensen,9.322719014323551e-07
+categorical__subcategory_monk-straps,8.786381831292947e-07
+"categorical__size_size: xxl | us18, it54",6.544644845452633e-07
+categorical__size_men's size: 12.5 | eu 45.5,5.107069619214292e-07
+categorical__size_women's size: 4.5,4.0284967948799986e-07
+categorical__brand_ermanno scervino,2.648703369047754e-07
+"categorical__size_size: l | us10, dk40",2.1817768888342295e-07
+binary__is_cotton,0.0
+binary__is_polyester,0.0
+categorical__subcategory_infrequent_sklearn,0.0
